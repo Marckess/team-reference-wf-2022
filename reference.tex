@@ -1,0 +1,591 @@
+\documentclass[9pt, a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\decimalpoint
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage[margin=0.3in,headsep=0in,landscape]{geometry}
+\usepackage{fancyhdr}
+\usepackage[inline]{enumitem}
+\usepackage{float}
+\usepackage{cancel}
+\usepackage{bigints}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{listingsutf8}
+\usepackage{algpseudocode}
+\usepackage{algorithm}
+\usepackage{apacite}
+\usepackage{minted}
+\usepackage{tcolorbox}
+\usepackage{multicol}
+\usepackage{hyperref}
+\usepackage[space]{grffile}
+\hypersetup{
+	colorlinks,
+	citecolor=black,
+	filecolor=black,
+	linkcolor=black,
+	urlcolor=black
+}
+\usepackage{tipa}
+\pagestyle{fancy}
+\newcommand{\xvdash}[1]{%
+	\vdash^{\mkern-10mu\scriptscriptstyle\rule[-.9ex]{0pt}{0pt}#1}%
+}
+\fancyhf{}
+\setlength{\headheight}{15pt} 
+\lhead{\textbf{University:} Escuela Superior de Cómputo - Instituto Politécnico Nacional $\quad$ \textbf{Team:} Chilaquiles con Pollo}
+\rhead{\textbf{\thepage}}
+\setlength{\parskip}{0.5em}
+\newcommand{\ve}[1]{\overrightarrow{#1}}
+\newcommand{\abs}[1]{\left\lvert #1 \right\lvert}
+\newcommand{\blank}{\text{\textcrb}}
+\title{Reference - Chilaquiles Con Pollo}
+
+\lstdefinestyle{customc}{
+	belowcaptionskip=1\baselineskip,
+	breaklines=true,
+	frame=L,
+	xleftmargin=\parindent,
+	language=C++,
+	showstringspaces=false,
+	basicstyle=\ttfamily,
+	keywordstyle=\bfseries\color{green!40!black},
+	commentstyle=\itshape\color{purple!40!black},
+	identifierstyle=\color{blue},
+	numbers=left,
+	stringstyle=\color{orange},
+}
+
+\setlength{\columnsep}{0.5cm}
+\setlength{\columnseprule}{0.1pt}
+
+\newcommand{\genstirlingI}[3]{%
+	\genfrac{[}{]}{0pt}{#1}{#2}{#3}%
+}
+\newcommand{\genstirlingII}[3]{%
+	\genfrac{\{}{\}}{0pt}{#1}{#2}{#3}%
+}
+\newcommand{\genEuler}[3]{%
+	\genfrac{<}{>}{0pt}{#1}{#2}{#3}%
+}
+\newcommand{\stirlingI}[2]{\genstirlingI{}{#1}{#2}}
+\newcommand{\stirlingII}[2]{\genstirlingII{}{#1}{#2}}
+\newcommand{\euler}[2]{\genEuler{}{#1}{#2}}
+
+\begin{document}
+	%\begin{multicols*}{2}
+	%\tableofcontents
+	%\end{multicols*}
+	
+	\begin{multicols*}{3}
+	\section{Álgebra lineal}
+		\subsection{Gauss Jordan}
+		\inputminted[tabsize=2,breaklines,firstline=147,lastline=190,fontsize=\footnotesize]{c++}{\detokenize{"Algebra lineal/matrix.cpp"}}
+		
+		\subsection{Matriz inversa}
+		\inputminted[tabsize=2,breaklines,firstline=204,lastline=225,fontsize=\footnotesize]{c++}{\detokenize{"Algebra lineal/matrix.cpp"}}
+		
+		\subsection{Determinante}
+		\inputminted[tabsize=2,breaklines,firstline=227,lastline=240,fontsize=\footnotesize]{c++}{\detokenize{"Algebra lineal/matrix.cpp"}}
+		
+		\subsection{Recurrencias lineales}
+		\inputminted[tabsize=2,breaklines,firstline=7,lastline=33,fontsize=\footnotesize]{c++}{\detokenize{"Algebra lineal/recurrence.cpp"}}
+		
+		\subsection{Berlekamp-Massey}
+		\inputminted[tabsize=2,breaklines,firstline=35,lastline=70,fontsize=\footnotesize]{c++}{\detokenize{"Algebra lineal/recurrence.cpp"}}
+		
+		\subsection{Simplex}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Algebra lineal/simplex.cpp"}}
+		
+	
+	\section{Estructuras de datos}
+		\subsection{BIT}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/BitRangeUpdate.cpp"}}
+		
+		\subsection{Treap}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/DynamicTreap.cpp"}}
+		
+		\subsection{Ordered Set C++}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/OrderedSet.cpp"}}
+		
+		\subsection{Splay Tree}
+		\inputminted[tabsize=2,breaklines,firstline=1,lastline=114,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/LinkCutTree.cpp"}}
+		
+		\subsection{Link Cut Tree}
+		\inputminted[tabsize=2,breaklines,firstline=116,lastline=170,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/LinkCutTree.cpp"}}
+		
+		\subsection{Sparse table}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/SparseTable.cpp"}}
+		
+		\subsection{Disjoint Sparse Table}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/Disjoint Sparse Table.cpp"}}
+		
+		\subsection{Sparse Table 2D}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/Sparse Table 2D.cpp"}}
+		
+		\subsection{Wavelet tree}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/WaveletTree.cpp"}}
+		
+		\subsection{KD Tree}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/KD Tree.cpp"}}
+
+		\subsection{DSU - Queue rollback}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Estructuras de datos/DSU - Queue roll back.cpp"}}
+		
+	
+	\section{Aplicaciones de FFT}
+		\subsection{Valores para escoger el generador y el módulo}
+			\begin{table}[H]
+				\centering
+				\begin{tabular}{|p{1.6cm}|p{1.6cm}|p{4.3cm}|}
+					\hline
+					Generador ($g$) & Tamaño máximo del vector ($n$) & Módulo $p$ \\ \hline
+					3 & $2^{16}$ & $1 \times 2^{16} + 1 = 65537$ \\ \hline
+					10 & $2^{18}$ & $3 \times 2^{18} + 1 = 786433$ \\ \hline
+					3 & $2^{19}$ & $11 \times 2^{19} + 1 = 5767169$ \\ \hline
+					\textbf{3} & $\mathbf{2^{20}}$ & $7 \times 2^{20} + 1 = \textbf{7340033}$ \\ \hline
+					3 & $2^{21}$ & $11 \times 2^{21} + 1 = 23068673$ \\ \hline
+					3 & $2^{22}$ & $25 \times 2^{22} + 1 = 104857601$ \\ \hline
+					3 & $2^{22}$ & $235 \times 2^{22} + 1 = 985661441$ \\ \hline
+					26 & $2^{23}$ & $105 \times 2^{23} + 1 = 880803841$ \\ \hline
+					\textbf{3} & $\mathbf{2^{23}}$ & $119 \times 2^{23} + 1 = \textbf{998244353}$ \\ \hline
+					11 & $2^{24}$ & $45 \times 2^{24} + 1 = 754974721$ \\ \hline
+					3 & $2^{25}$ & $5 \times 2^{25} + 1 = 167772161$ \\ \hline
+					3 & $2^{26}$ & $7 \times 2^{26} + 1 = 469762049$ \\ \hline
+					31 & $2^{27}$ & $15 \times 2^{27} + 1 = 2013265921$ \\ \hline
+				\end{tabular}
+			\end{table}
+		
+		\subsection{Inverso multiplicativo de un polinomio}
+		\inputminted[tabsize=2,breaklines,firstline=137,lastline=158,fontsize=\small]{c++}{\detokenize{"FFT/fft.cpp"}}
+		
+		\subsection{Raíz cuadrada de un polinomio}
+		\inputminted[tabsize=2,breaklines,firstline=160,lastline=181,fontsize=\small]{c++}{\detokenize{"FFT/fft.cpp"}}
+		
+		\subsection{Logaritmo y exponencial de un polinomio}
+		\inputminted[tabsize=2,breaklines,firstline=183,lastline=225,fontsize=\small]{c++}{\detokenize{"FFT/fft.cpp"}}
+		
+		\subsection{Cociente y residuo de dos polinomios}
+		\inputminted[tabsize=2,breaklines,firstline=227,lastline=252,fontsize=\small]{c++}{\detokenize{"FFT/fft.cpp"}}
+		
+		\subsection{Multievaluación rápida}
+		\inputminted[tabsize=2,breaklines,firstline=254,lastline=294,fontsize=\small]{c++}{\detokenize{"FFT/fft.cpp"}}
+		
+		\subsection{Interpolación}
+		\inputminted[tabsize=2,breaklines,firstline=296,lastline=320,fontsize=\small]{c++}{\detokenize{"FFT/fft.cpp"}}
+		
+		\subsection{Half GCD}
+		\inputminted[tabsize=2,breaklines,firstline=322,lastline=397,fontsize=\small]{c++}{\detokenize{"FFT/fft.cpp"}}
+		
+		\subsection{DFT con tamaño de vector arbitrario (algoritmo de Bluestein)}
+		\inputminted[tabsize=2,breaklines,firstline=399,lastline=419,fontsize=\small]{c++}{\detokenize{"FFT/fft.cpp"}}
+
+  		\subsection{Online FFT}
+		\inputminted[tabsize=2,breaklines,firstline=726,lastline=764,fontsize=\small]{c++}{\detokenize{"FFT/fft.cpp"}}
+		
+		\subsection{Fast Wavelet Transform}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"FFT/fwt.cpp"}}
+		
+	
+	\section{Flujos}
+		\subsection{Definiciones}
+		\inputminted[tabsize=2,breaklines,firstline=4,lastline=36,fontsize=\footnotesize]{c++}{\detokenize{"Flujos/flow.cpp"}}
+			
+			\subsubsection{Algoritmo de Dinic $O(V^2E)$}
+			\inputminted[tabsize=2,breaklines,firstline=39,lastline=78,fontsize=\footnotesize]{c++}{\detokenize{"Flujos/flow.cpp"}}
+			
+			\subsubsection{Flujo máximo de costo mínimo}
+			\inputminted[tabsize=2,breaklines,firstline=81,lastline=115,fontsize=\footnotesize]{c++}{\detokenize{"Flujos/flow.cpp"}}
+		
+		\subsection{Push Relabel}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Flujos/PushRelabel.cpp"}}
+		
+	
+	\section{Geometría}
+		\subsection{Líneas y segmentos}
+			\subsubsection{Verificar si un punto pertenece a una línea o segmento}
+			\inputminted[tabsize=2,breaklines,firstline=62,lastline=70,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Intersección de líneas}
+			\inputminted[tabsize=2,breaklines,firstline=72,lastline=91,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Intersección línea-segmento}
+			\inputminted[tabsize=2,breaklines,firstline=93,lastline=106,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Intersección de segmentos}
+			\inputminted[tabsize=2,breaklines,firstline=108,lastline=125,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Distancia punto-recta}
+			\inputminted[tabsize=2,breaklines,firstline=127,lastline=130,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+		
+		\subsection{Círculos}
+			\subsubsection{Intersección línea-círculo}
+			\inputminted[tabsize=2,breaklines,firstline=339,lastline=349,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Intersección de círculos}
+			\inputminted[tabsize=2,breaklines,firstline=367,lastline=382,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Tangentes}
+			\inputminted[tabsize=2,breaklines,firstline=405,lastline=417,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Intersección polígono-círculo}
+			\inputminted[tabsize=2,breaklines,firstline=339,lastline=358,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			\inputminted[tabsize=2,breaklines,firstline=398,lastline=403,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			\inputminted[tabsize=2,breaklines,firstline=419,lastline=454,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Smallest enclosing circle}
+			\inputminted[tabsize=2,breaklines,firstline=456,lastline=487,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Área de unión de círculos}
+			\inputminted[tabsize=2,breaklines,firstline=773,lastline=845,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+		
+		\subsection{Polígonos}
+			\subsubsection{Verificar si un punto pertenece a un polígono}
+			\inputminted[tabsize=2,breaklines,firstline=171,lastline=195,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Verificar si un punto pertenece a un polígono convexo $O(\log n)$}
+			\inputminted[tabsize=2,breaklines,firstline=197,lastline=220,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Cortar un polígono con una recta}
+			\inputminted[tabsize=2,breaklines,firstline=226,lastline=242,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+						
+			\subsubsection{Diámetro y ancho}
+			\inputminted[tabsize=2,breaklines,firstline=284,lastline=298,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Smallest enclosing rectangle}
+			\inputminted[tabsize=2,breaklines,firstline=300,lastline=319,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+		
+		\subsection{Otros}
+			\subsubsection{Par de puntos más cercanos}
+			\inputminted[tabsize=2,breaklines,firstline=489,lastline=515,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Suma Minkowski}
+			\inputminted[tabsize=2,breaklines,firstline=582,lastline=603,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Triangulación de Delaunay $O(n \log n)$}
+			\inputminted[tabsize=2,breaklines,firstline=605,lastline=771,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+			\subsubsection{Half plane intersection}
+			\inputminted[tabsize=2,breaklines,firstline=847,lastline=920,fontsize=\footnotesize]{c++}{\detokenize{"Geometria/geometry.cpp"}}
+			
+	
+	\section{Grafos}
+		\subsection{Puentes y puntos de articulación en grafo no dirigido}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Grafos/graph.cpp"}}
+		
+		\subsection{Circuito euleriano}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Grafos/EulerianCircuit.cpp"}}
+		
+		\subsection{Dominator tree}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Grafos/DominatorTree.cpp"}}
+
+		\subsection{K caminos más cortos}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Grafos/K-Shortest paths.cpp"}}
+
+	
+	\section{Cadenas}
+		\subsection{KMP}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Strings/kmp.cpp"}}
+		
+		\subsection{Aho Corasick}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Strings/AhoCorasick.cpp"}}
+		
+		\subsection{Manacher}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Strings/Manacher.cpp"}}
+		
+		\subsection{Palindromic Tree}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Strings/PalindromicTree.cpp"}}
+		
+		\subsection{Suffix Array}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Strings/SuffixArray.cpp"}}
+		
+		\subsection{Suffix Automaton}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Strings/SuffixAutomaton.cpp"}}
+		
+		\subsection{Z-Function}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Strings/ZFunction.cpp"}}
+		
+		\subsection{Finite State Machine for KMP}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Strings/FiniteStateMachineForKMP.cpp"}}
+		
+	
+	\section{Teoría de números}
+		\subsection{Teorema chino del residuo}
+		\inputminted[tabsize=2,breaklines,firstline=22,lastline=34,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+
+		\subsection{Criba lineal para funciones multiplicativas}
+		\inputminted[tabsize=2,breaklines,firstline=36,lastline=67,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+		
+		\subsection{Miller Rabin y Pollard-Rho}
+		\inputminted[tabsize=2,breaklines,firstline=69,lastline=121,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+		\subsection{Orden multiplicativo, raíces primitivas y raíces de la unidad}
+			\subsubsection{Función $\lambda$ de Carmichael}
+			\inputminted[tabsize=2,breaklines,firstline=123,lastline=137,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Orden multiplicativo módulo $m$}
+			\inputminted[tabsize=2,breaklines,firstline=139,lastline=152,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Logaritmo discreto}
+			\inputminted[tabsize=2,breaklines,firstline=154,lastline=177,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Algoritmo de -Shanks para raíces cuadradas módulo $p$}
+			\inputminted[tabsize=2,breaklines,firstline=179,lastline=208,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+		\subsection{Particiones}
+			\subsubsection{Función $P$ (particiones de un entero positivo)}
+			\inputminted[tabsize=2,breaklines,firstline=210,lastline=237,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Función $Q$ (particiones de un entero positivo en distintos sumandos)}
+			\inputminted[tabsize=2,breaklines,firstline=239,lastline=286,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Número de factorizaciones ordenadas}
+			\inputminted[tabsize=2,breaklines,firstline=288,lastline=316,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Número de factorizaciones no ordenadas}
+			\inputminted[tabsize=2,breaklines,firstline=318,lastline=344,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+		\subsection{Otros}
+			\subsubsection{Fracciones continuas}
+			\inputminted[tabsize=2,breaklines,firstline=346,lastline=388,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Ecuación de Pell}
+			\inputminted[tabsize=2,breaklines,firstline=390,lastline=403,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Suma de la función piso}
+			\inputminted[tabsize=2,breaklines,firstline=405,lastline=412,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Factorial módulo}
+			\inputminted[tabsize=2,breaklines,firstline=414,lastline=429,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Primo como suma de dos cuadrados}
+			\inputminted[tabsize=2,breaklines,firstline=431,lastline=450,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/numberTheory.cpp"}}
+			
+			\subsubsection{Prime counting function in $O(n^{3/4}/\ln(n))$}
+			\inputminted[tabsize=2,breaklines,firstline=7,lastline=65,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/pi.cpp"}}
+			
+			\subsubsection{Suma de función multiplicativa general}
+			\inputminted[tabsize=2,breaklines,firstline=67,lastline=87,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/pi.cpp"}}
+			
+			\subsubsection{Powerful sieve}
+			\inputminted[tabsize=2,breaklines,firstline=106,lastline=125,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/pi.cpp"}}
+			
+			\subsubsection{Permutations}
+			\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Teoria de numeros/Permutations.cpp"}}
+		
+	
+	\section{Temas especiales}
+		\subsection{Divide and Conquer DP}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Special Topics/DivideandConquerDP.cpp"}}
+		
+		\subsection{Convex Hull Trick}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Special Topics/ConvexHullTrick.cpp"}}
+		
+		\subsection{Fast Input Python}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{python}{\detokenize{"Special Topics/FastInputPython.py"}}
+		
+		\subsection{Código Gray}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Special Topics/grayCode.cpp"}}
+		
+		\subsection{Hidden STL C++}
+		\inputminted[tabsize=2,breaklines,fontsize=\footnotesize]{c++}{\detokenize{"Special Topics/HiddenSTL.cpp"}}
+	
+	\section{Notas}
+		\subsection{Bipartite graphs}
+			\begin{itemize}
+				\item A graph is bipartite if and only if it does not contain an odd cycle.
+				\item Every planar graph whose faces all have even length is bipartite.
+				\item Number of trees in MM = $N - \abs{MM}$
+				\item $\abs{MVC} + \abs{MIVS} = n$
+				\item $\abs{MEC} + \abs{MM} = n$
+				\item $\abs{MM} = \abs{MVC}$
+				\item Cover DAG with minimum number of paths: $n - \abs{MM}$
+				\item To find MVC: One of the end points of MM is in MVC. Try first w/ unmatched vertex and then with matched vertex.
+				\item MIVS is the complement of MVC.
+			\end{itemize}
+		\subsection{Max flow}
+			Minimum Disjoint Path Cover = $N - Max flow$
+			
+		\subsection{DP Optimizations}
+			\begin{itemize}
+				\item \textbf{Convex Hull Optimization 1}: $\displaystyle dp[i] = \min_{j<i} (dp[j] + b[j]*a[i])$ \\
+				Conditions: $b[j] \geq b[j+1]$ and $a[i] \leq a[i+1]$ \\
+				Complexity: $O(n^2) \to O(n)$
+				\item \textbf{Convex Hull Optimization 2}: $\displaystyle dp[i][j] = \min_{k<j} (dp[i-1][k] + b[k]*a[j])$ \\
+				Conditions: $b[k] \geq b[k+1]$ and $a[j] \leq a[j+1]$ \\
+				Complexity: $O(kn^2) \to O(kn)$
+				\item \textbf{Divide and Conquer Optimization}: $\displaystyle dp[i][j] = \min_{k<j}(dp[i-1][k]+C[k][j])$ \\
+				Conditions: $A[i][j] \leq A[i][j+1]$ \\
+				Complexity: $O(kn^2) \to O(kn \log n)$
+				\item \textbf{Knuth Optimization:} $\displaystyle dp[i][j] = \min_{i<k<j}(dp[i][k] + dp[k][j]) + C[i][j]$ \\
+				Conditions: $A[i][j-1] \leq A[i][j] \leq A[i+1][j]$ \\
+				Complexity: $O(n^3) \to O(n^2)$
+			\end{itemize}
+			Where $A[i][j]$ is the smallest $k$ that gives the optimal answer and $C[i][j]$ is some given cost function.
+			
+			\subsection{Números de Stirling del primer tipo}
+				$\stirlingI{n}{k}$ representa el número de permutaciones de $n$ elementos en exactamente $k$ ciclos disjuntos.
+				\begin{align*}
+					\stirlingI{0}{0} &= 1 \\
+					\stirlingI{0}{n} &= \stirlingI{n}{0} = 0 \quad &, \quad n>0 \\
+					\stirlingI{n}{k} &= (n-1)\stirlingI{n-1}{k} + \stirlingI{n-1}{k-1} \quad &, \quad k>0 \\
+					\sum_{k=0}^{\infty} \stirlingI{n}{k} x^k &= \prod_{k=0}^{n-1}(x+k)
+				\end{align*}
+			
+			\subsection{Números de Stirling del segundo tipo}
+				$\stirlingII{n}{k}$ representa el número de formas de particionar un conjunto de $n$ objetos distinguibles en $k$ subconjuntos no vacíos.
+				\begin{align*}
+					\stirlingII{0}{0} &= 1 \\
+					\stirlingII{0}{n} &= \stirlingII{n}{0} = 0 \quad &, \quad n>0 \\
+					\stirlingII{n}{k} &= k\stirlingII{n-1}{k} + \stirlingII{n-1}{k-1} \quad &, \quad k>0 \\
+					&= \sum_{j=0}^{k} \dfrac{j^n}{j!} \cdot \dfrac{(-1)^{k-j}}{(k-j)!}
+				\end{align*}
+			
+			\subsection{Números de Euler}
+				$\euler{n}{k}$ representa el número de permutaciones de $1$ a $n$ en donde exactamente $k$ números son mayores que el número anterior, es decir, cuántas permutaciones tienen $k$ ``ascensos''.
+				\begin{align*}
+					\euler{1}{0} &= 1 \\
+					\euler{n}{k} &= (n-k)\euler{n-1}{k-1} + (k+1)\euler{n-1}{k} \quad &, \quad n \geq 2 \\
+					&= \sum_{j=0}^{k} (-1)^j \binom{n+1}{j} (k+1-j)^n \\
+					\sum_{n=0}^{\infty} n^k x^n &= \dfrac{\displaystyle \sum_{i=0}^{k-1} \euler{k}{i} x^{i+1}}{(1-x)^{k+1}} \quad , \quad k \geq 1
+				\end{align*}
+			
+			\subsection{Números de Bell}
+				$B_n$ representa el número de formas de particionar un conjunto de $n$ elementos.
+				\begin{align*}
+					B_n &= \sum_{k=0}^{n}\stirlingII{n}{k} = \sum_{k=0}^{n-1}\binom{n-1}{k} B_k \\
+				\sum_{k=0}^{\infty} \dfrac{B_n}{n!}x^n &= e^{e^x-1}
+				\end{align*}
+			
+			\subsection{Números de Bernoulli}
+				\begin{align*}
+					{B_0}^+ &= 1 \\
+					{B_n}^+ &= 1 - \sum_{k=0}^{n-1}\binom{n}{k}\dfrac{{B_k}^+}{n-k+1} \\
+					\sum_{n=0}^{\infty} \dfrac{{B_n}^+ x^n}{n!} &= \dfrac{x}{1-e^{-x}} = \dfrac{1}{\frac{1}{1!}-\frac{x}{2!}+\frac{x^2}{3!}-\frac{x^3}{4!}+\cdots}
+				\end{align*}
+			
+			\subsection{Fórmula de Faulhaber}
+				\begin{align*}
+				S_p(n) &= \sum_{k=1}^{n}k^p = \dfrac{1}{p+1}\sum_{k=0}^{p} \binom{p+1}{k} {B_k}^+ n^{p+1-k}
+				\end{align*}
+			
+			\subsection{Números armónicos}
+				\begin{align*}
+					H_n &= \sum_{k=1}^{n} \dfrac{1}{k} \approx \ln(n) + \gamma + \dfrac{1}{2n} - \dfrac{1}{12n^2} \\
+					\gamma &\approx 0.577215664901532860606512
+				\end{align*}
+			
+			\subsection{Aproximación de Stirling}
+				\begin{align*}
+					\ln(n!) &\approx n\ln(n) - n + \dfrac{1}{2}\ln(2 \pi n) \\
+					\text{\# de dígitos de $n!$} &= 1 + \left\lfloor n\log\left(\dfrac{n}{e}\right) + \dfrac{1}{2}\log(2 \pi n) \right\rfloor \quad \text{($n \geq 30$)}
+				\end{align*}
+			
+			\subsection{Generador de ternas pitagóricas}
+				\begin{align*}
+					(a,b,c) &= (m^2-n^2, 2mn, m^2+n^2)
+				\end{align*}
+				donde $n \geq 1$, $m>n$, $\gcd(m,n)=1$ y $m,n$ tienen distinta paridad.
+			
+			\subsection{Árbol de Stern–Brocot}
+			Todos los racionales positivos se pueden representar como un árbol binario de búsqueda completo infinito con raíz $\frac{1}{1}$.
+			\begin{itemize}
+				\item Dado un racional $q=[a_0;a_1,a_2,\ldots,a_k]$ donde $a_k \neq 1$, sus hijos serán $[a_0;a_1,a_2,\ldots,a_k+1]$ y $[a_0;a_1,a_2,\ldots,a_k-1,2]$, y su padre será $[a_0;a_1,a_2,\ldots,a_k-1]$.
+				\item Para hallar el camino de la raíz $\frac{1}{1}$ a un racional $q$, se usa búsqueda binaria iniciando con $L=\frac{0}{1}$ y $R=\frac{1}{0}$. Para hallar $M$ se supone que $L=\frac{a}{b}$ y $\frac{c}{d}$, entonces $M=\frac{a+c}{b+d}$.
+			\end{itemize}
+			
+			\subsection{Combinatoria}
+			\begin{itemize}
+				\item Principio de las casillas: al colocar $n$ objetos en $k$ lugares hay al menos $\lceil \frac{n}{k} \rceil$ objetos en un mismo lugar.
+				\item Número de funciones: sean $A$ y $B$ conjuntos con $m=\abs{A}$ y $n=\abs{B}$. Sea $f : A \to B$:
+				\begin{itemize}
+					\item Si $m \leq n$, entonces hay $\displaystyle m!\binom{n}{m}$ funciones inyectivas $f$.
+					\item Si $m=n$, entonces hay $n!$ funciones biyectivas $f$.
+					\item Si $m \geq n$, entonces hay $n!\stirlingII{m}{n}$ funciones suprayectivas $f$.
+				\end{itemize}
+				\item Barras y estrellas: ¿cuántas soluciones en los enteros no negativos tiene la ecuación $\displaystyle \sum_{i=1}^{k}x_i = n$? Tiene  $\displaystyle \binom{n+k-1}{k-1}$ soluciones.
+				\item ¿Cuántas soluciones en los enteros positivos tiene la ecuación $\displaystyle \sum_{i=1}^{k}x_i = n$? Tiene  $\displaystyle \binom{n-1}{k-1}$ soluciones.
+				\item Desordenamientos: $a_0=1$, $a_1=0$, $a_n=(n-1)(a_{n-1}+a_{n-2})=na_{n-1}+(-1)^n$.
+				\item Sea $f(x)$ una función. Sea $g_n(x)=x g_{n-1}'(x)$ con $g_0(x)=f(x)$. Entonces $g_n(x)=\sum_{k=0}^{n} \stirlingII{n}{k} x^k f^{(k)}(x)$.
+				\item Supongamos que tenemos $m+1$ puntos: $(0, y_0)$, $(1, y_1)$, $\ldots$, $(m, y_m)$. Entonces el polinomio $P(x)$ de grado $m$ que pasa por todos ellos es:
+				\begin{align*}
+				P(x) &= \left[ \prod_{i=0}^{m}(x-i) \right] (-1)^m \sum_{i=0}^{m} \dfrac{y_i (-1)^i}{(x-i)i!(m-i)!}
+				\end{align*}
+				\item Sea $a_0, a_1, \ldots$ una recurrencia lineal homogénea de grado $d$ dada por $\displaystyle a_n=\sum_{i=1}^{d} b_i a_{n-i}$ para $n \geq d$ con términos iniciales $a_0, a_1, \ldots, a_{d-1}$. Sean $A(x)$ y $B(x)$ las funciones generadoras de las sucesiones $a_n$ y $b_n$ respectivamente, entonces se cumple que $A(x)=\dfrac{A_0(x)}{1-B(x)}$, donde $\displaystyle A_0(x)=\sum_{i=0}^{d-1} \left[ a_i - \sum_{j=0}^{i-1}a_j b_{i-j} \right] x^i$.
+				\item Si queremos obtener otra recurrencia $c_n$ tal que $c_n=a_{kn}$, las raíces del polinomio característico de $c_n$ se obtienen al elevar todas las raíces del polinomio característico de $a_n$ a la $k$-ésima potencia; y sus términos iniciales serán $a_0, a_k, \ldots, a_{k(d-1)}$.
+			\end{itemize}
+			
+			\subsection{Grafos}
+			\begin{itemize}
+				\item Sea $d_n$ el número de grafos con $n$ vértices etiquetados: $\displaystyle d_n = 2^{\binom{n}{2}}$.
+				\item Sea $c_n$ el número de grafos conexos con $n$ vértices etiquetados. Tenemos la recurrencia: $c_1=1$ y $\displaystyle d_n = \sum_{k=1}^{n} \binom{n-1}{k-1} c_k d_{n-k}$. También se cumple, usando funciones generadoras exponenciales, que $C(x)=1+\ln(D(x))$.
+				\item Sea $t_n$ el número de torneos fuertemente conexos en $n$ nodos etiquetados. Tenemos la recurrencia $t_1=1$ y $\displaystyle d_n = \sum_{k=1}^{n} \binom{n}{k} t_k d_{n-k}$. Usando funciones generadoras exponenciales, tenemos que $T(x)=1-\dfrac{1}{D(x)}$.
+				\item Número de spanning trees en un grafo completo con $n$ vértices etiquetados: $n^{n-2}$.
+				\item Número de bosques etiquetados con $n$ vértices y $k$ componentes conexas: $kn^{n-k-1}$.
+				\item Para un grafo no dirigido simple $G$ con $n$ vértices etiquetados de $1$ a $n$, sea $Q=D-A$, donde $D$ es la matriz diagonal de los grados de cada nodo de $G$ y $A$ es la matriz de adyacencia de $G$. Entonces el número de spanning trees de $G$ es igual a cualquier cofactor de $Q$.
+			\end{itemize}
+			
+			\subsection{Teoría de números}
+			\begin{align*}
+			\sum_{k=1}^{n} \text{lcm}(k,n) &= \dfrac{n}{2} + \dfrac{n}{2}\sum_{d | n} d\varphi(d) = \dfrac{n}{2} + \dfrac{n}{2} \prod_{p^a | n} \dfrac{p^{2a+1}+1}{p+1} \\
+			\sum_{k=1}^{n} \gcd(k,n) &= \sum_{d | n} d\varphi\left(\dfrac{n}{d}\right) = \prod_{p^a | n} p^{a-1}(1+(a+1)(p-1))
+			\end{align*}
+			
+			\begin{itemize}
+				\item Teorema de Lucas:
+				\begin{align*}
+				\binom{m}{n} &\equiv \prod_{i=0}^{k} \binom{m_i}{k_i} \pmod{p} \\
+				m = \sum_{i=0}^{k} m_i p^i \quad &, \quad n = \sum_{i=0}^{k} n_i p^i \\
+				0 \leq m_i &, n_i < p
+				\end{align*}
+				
+				\item Sean $a,b,c \in \mathbb{Z}$ con $a \neq 0$ y $b \neq 0$. La ecuación $ax+by=c$ tiene como soluciones:
+				\begin{align*}
+				x = \dfrac{x_0 c - bk}{d} , \quad y = \dfrac{y_0 c + ak}{d} 
+				\end{align*}
+				para toda $k \in \mathbb{Z}$ si y solo si $d | c$, donde $ax_0+by_0=\gcd(a,b)=d$ (Euclides extendido). Si $a$ y $b$ tienen el mismo signo, hay exactamente $\max\left( \left\lfloor\dfrac{x_0 c}{\abs{b}}\right\rfloor + \left\lfloor\dfrac{y_0 c}{\abs{a}}\right\rfloor + 1, 0 \right)$ soluciones no negativas. Si tienen el signo distinto, hay infinitas soluciones no negativas.
+				
+				\item Sean $\displaystyle h(n) = \sum_{k=1}^{n} f\left(\left\lfloor \dfrac{n}{k} \right\rfloor\right) g(k)$, $\displaystyle G(n)=\sum_{k=1}^{n}g(k)$ y $m=\left\lfloor \sqrt{n} \right\rfloor$, entonces:
+				\begin{align*}
+				h(n) &= \sum_{k=1}^{\lfloor n/m \rfloor}f\left(\left\lfloor \dfrac{n}{k} \right\rfloor\right) g(k) + \sum_{k=1}^{m-1} \left( G\left(\left\lfloor \dfrac{n}{k} \right\rfloor\right) - G\left(\left\lfloor \dfrac{n}{k+1} \right\rfloor\right) \right)f(k)
+				\end{align*}
+				
+				\item Sean $\displaystyle F(n)=\sum_{k=1}^{n}f(k)$, $\displaystyle G(n)=\sum_{k=1}^{n}g(k)$, $\displaystyle h(n)=(f * g)(n)=\sum_{d | n}f(d)g\left(\dfrac{n}{d}\right)$ y $\displaystyle H(n)=\sum_{k=1}^{n}h(k)$, entonces:
+				\begin{align*}
+				H(n) &= \sum_{k=1}^{n}f(k)G\left(\left\lfloor \dfrac{n}{k} \right\rfloor\right)
+				\end{align*}
+				
+				\item Sean $\displaystyle \Phi_p(n) = \sum_{k=1}^{n}k^p\varphi(k)$ y $\displaystyle M_p(n) = \sum_{k=1}^{n}k^p\mu(k)$. Aplicando lo anterior, podemos calcular $\Phi_p(n)$ y $M_p(n)$ con complejidad $O(n^{2/3})$ si precalculamos con fuerza bruta los primeros $\lfloor n^{2/3} \rfloor$ valores, y para los demás, usamos las siguientes recurrencias (DP con \texttt{map}):
+				{\small
+					\begin{align*}
+					\Phi_p(n) &= S_{p+1}(n) - \sum_{k=2}^{\lfloor n/m \rfloor} k^p \Phi_p\left(\left\lfloor \dfrac{n}{k}  \right\rfloor\right) - \sum_{k=1}^{m-1} \left( S_p\left(\left\lfloor \dfrac{n}{k} \right\rfloor\right) - S_p\left(\left\lfloor \dfrac{n}{k+1} \right\rfloor\right) \right)\Phi_p(k) \\
+					M_p(n) &= 1 - \sum_{k=2}^{\lfloor n/m \rfloor} k^p M_p\left(\left\lfloor \dfrac{n}{k}  \right\rfloor\right) - \sum_{k=1}^{m-1} \left( S_p\left(\left\lfloor \dfrac{n}{k} \right\rfloor\right) - S_p\left(\left\lfloor \dfrac{n}{k+1} \right\rfloor\right) \right)M_p(k)
+					\end{align*}
+				}
+				
+				\item En general, si queremos hallar $F(n)$ y existe una función mágica $g(n)$ tal que $G(n)$ y $H(n)$ se puedan calcular en $O(1)$, entonces:
+				\begin{align*}
+				F(n) &= \dfrac{1}{g(1)} \left[ H(n) - \sum_{k=2}^{\lfloor n/m \rfloor} g(k)F\left(\left\lfloor \dfrac{n}{k} \right\rfloor\right) - \sum_{k=1}^{m-1} \left( G\left(\left\lfloor \dfrac{n}{k} \right\rfloor\right) - G\left(\left\lfloor \dfrac{n}{k+1} \right\rfloor\right) \right)F(k) \right]
+				\end{align*}
+			\end{itemize}
+			
+			\subsection{Primos}
+			$10^2+1$, $10^3+9$, $10^4+7$, $10^5+3$, $10^6+3$, $10^7+19$, $10^8+7$, $10^9+7$, $10^{10}+19$, $10^{11}+3$, $10^{12}+39$, $10^{13}+37$, $10^{14}+31$, $10^{15}+37$, $10^{16}+61$, $10^{17}+3$, $10^{18}+3$.
+			
+			$10^2-3$, $10^3-3$, $10^4-27$, $10^5-9$, $10^6-17$, $10^7-9$, $10^8-11$, $10^9-63$, $10^{10}-33$, $10^{11}-23$, $10^{12}-11$, $10^{13}-29$, $10^{14}-27$, $10^{15}-11$, $10^{16}-63$, $10^{17}-3$, $10^{18}-11$.
+			
+			\subsection{Números primos de Mersenne}
+			Números primos de la forma $M_p=2^p-1$ con $p$ primo. Todos los números perfectos pares son de la forma $2^{p-1}M_p$ y viceversa.
+			
+			Los primeros 47 valores de $p$ son: 2, 3, 5, 7, 13, 17, 19, 31, 61, 89, 107, 127, 521, 607, 1279, 2203, 2281, 3217, 4253, 4423, 9689, 9941, 11213, 19937, 21701, 23209, 44497, 86243, 110503, 132049, 216091, 756839, 859433, 1257787, 1398269, 2976221, 3021377, 6972593, 13466917, 20996011, 24036583, 25964951, 30402457, 32582657, 37156667, 42643801, 43112609.
+			
+			\subsection{Números primos de Fermat}
+			Números primos de la forma $F_p=2^{2^p}+1$, solo se conocen cinco: 3, 5, 17, 257, 65537. Un polígono de $n$ lados es construible si y solo si $n$ es el producto de algunas potencias de dos y distintos primos de Fermat.
+	
+	\end{multicols*}
+	
+\end{document}
